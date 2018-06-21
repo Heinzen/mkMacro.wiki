@@ -22,7 +22,7 @@ This option causes the inputs to only be sent if Blade & Soul is in focus. In ot
 Define the desired inputs to be fired when the hotkey is pressed or toggled. Each input is separated by adding a semicolon (`;`) between skills.
 
 Example: `3;t;f` causes `3`, `t` and lastly `f` to be sent as inputs.
-Note: an extra semicolon at the end or beginning is unnecessary as the application will attempt to send empty inputs.
+Note: an extra semicolon at the end or beginning is undesirable as the application will attempt to send empty inputs.
 
 ## Persistent settings
 All of the settings (including toggles) will be saved in a `.ini` file whenever the application is closed. Renaming, deleting or editing the file in an unwanted fashion, will cause issues or cause the application settings to be reset to defaults.
