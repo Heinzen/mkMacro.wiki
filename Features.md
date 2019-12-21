@@ -25,7 +25,7 @@ Example: `3;t;f` causes `3`, `t` and lastly `f` to be sent as inputs.
 Note: an extra semicolon at the end or beginning is undesirable as the application will attempt to send empty inputs.
 
 ### (New!)
-Including a **double digit** value between the rotation (i.e. 3;50;t;10;f) will cause the rotation to have the specific time in milliseconds delayed between each input. In this case, fires `3`, waits for 50ms, fires `t`, waits for 10ms then fires `f`.
+Including a **double digit** value in the rotation (i.e. 3;50;t;10;f) will cause the rotation to have the specific time in milliseconds delayed between each input. In this case, fires `3`, waits for 50ms, fires `t`, waits for 10ms then fires `f`.
 
 ## Persistent settings
 All of the settings (including toggles) will be saved in a `.ini` file whenever the application is closed. Renaming, deleting or editing the file in an unwanted fashion, will cause issues or cause the application settings to be reset to defaults.
