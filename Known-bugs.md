@@ -1,0 +1,1 @@
+* Toggling/untoggling while it is firing rotation will not stop inputs
